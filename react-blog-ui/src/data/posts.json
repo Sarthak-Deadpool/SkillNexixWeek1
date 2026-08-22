@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Why React Server Components Change the Rules",
+    "excerpt": "A practical look at how server components shift data fetching and bundle size decisions away from the client, and what that means for your next project.",
+    "author": "Maya Chen",
+    "date": "2026-07-18",
+    "category": "React",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 2,
+    "title": "A Designer's Guide to Reading Code",
+    "excerpt": "You don't need to ship pull requests to work well with engineers. Here's the minimum fluency that makes cross-functional collaboration click.",
+    "author": "Owen Faris",
+    "date": "2026-07-11",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1550439062-609e1531270e?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 3,
+    "title": "Taming Async/Await in Large Codebases",
+    "excerpt": "Promise chains age badly. A set of patterns for keeping asynchronous JavaScript readable as your app grows past a handful of files.",
+    "author": "Priya Nandakumar",
+    "date": "2026-07-03",
+    "category": "JavaScript",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "9 min read"
+  },
+  {
+    "id": 4,
+    "title": "The Deep Work Block: A Field-Tested Schedule",
+    "excerpt": "Three years of iterating on a personal calendar to protect four uninterrupted hours a day, and what finally made it stick.",
+    "author": "Daniel Ortiz",
+    "date": "2026-06-27",
+    "category": "Productivity",
+    "image": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 5,
+    "title": "Edge Functions Are Quietly Eating the Backend",
+    "excerpt": "Compute keeps moving closer to the user. A survey of what belongs at the edge today, and what still needs a real server.",
+    "author": "Maya Chen",
+    "date": "2026-06-19",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "8 min read"
+  },
+  {
+    "id": 6,
+    "title": "React Hooks You're Probably Underusing",
+    "excerpt": "useReducer, useDeferredValue and useId rarely make it into tutorials, but each one solves a problem you've likely hit already.",
+    "author": "Priya Nandakumar",
+    "date": "2026-06-10",
+    "category": "React",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 7,
+    "title": "Designing Empty States People Actually Like",
+    "excerpt": "The blank screen is a chance to teach, not apologize. Notes on writing and designing for the moment before any data exists.",
+    "author": "Owen Faris",
+    "date": "2026-06-02",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 8,
+    "title": "A Practical Case for TypeScript's `unknown`",
+    "excerpt": "Reaching for `any` is a habit worth breaking. How the `unknown` type forces better guards without slowing you down.",
+    "author": "Daniel Ortiz",
+    "date": "2026-05-26",
+    "category": "JavaScript",
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 9,
+    "title": "Meetings Are a Tool, Not a Default",
+    "excerpt": "A short framework for deciding when a conversation needs a room and when it just needs a well-written doc.",
+    "author": "Maya Chen",
+    "date": "2026-05-19",
+    "category": "Productivity",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 10,
+    "title": "What Local-First Software Actually Requires",
+    "excerpt": "Offline support is more than a service worker. A look at conflict resolution, sync engines, and the trade-offs nobody mentions.",
+    "author": "Priya Nandakumar",
+    "date": "2026-05-11",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&q=80&auto=format&fit=crop",
+    "readTime": "10 min read"
+  },
+  {
+    "id": 11,
+    "title": "Building a Design System Nobody Fights",
+    "excerpt": "Adoption fails when a system is handed down instead of built with the people who use it daily. Lessons from three rollouts.",
+    "author": "Owen Faris",
+    "date": "2026-05-04",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=1200&q=80&auto=format&fit=crop&sat=-40",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 12,
+    "title": "React State Management Without the Ceremony",
+    "excerpt": "Before reaching for a library, it's worth knowing exactly what built-in state and context can and can't handle well.",
+    "author": "Daniel Ortiz",
+    "date": "2026-04-27",
+    "category": "React",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&q=80&auto=format&fit=crop&sat=-20",
+    "readTime": "8 min read"
+  }
+]
